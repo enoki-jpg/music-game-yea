@@ -44,7 +44,7 @@ radius = 5.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
 size = Vector2(114, 20)
 
-[sub_resource type="Environment" id="Environment_3vyb7"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3vyb7"]
 
 [node name="player" type="CharacterBody2D" unique_id=359039565]
 
@@ -63,5 +63,11 @@ shape = SubResource("CircleShape2D_qneob")
 position = Vector2(39, 19)
 shape = SubResource("RectangleShape2D_g2els")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="CollisionShape2D2" unique_id=922841855]
-environment = SubResource("Environment_3vyb7")
+[node name="Hitbox" type="Area2D" parent="." unique_id=1259504753]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1376024114]
+shape = SubResource("RectangleShape2D_3vyb7")
+
+[node name="ColorRect" type="ColorRect" parent="Hitbox" unique_id=1229460907]
+offset_right = 40.0
+offset_bottom = 40.0
